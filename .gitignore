@@ -1,0 +1,59 @@
+# ==========================================
+# 1. AMBIENTI VIRTUALI E COMPILATI PYTHON
+# ==========================================
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ==========================================
+# 2. CHIAVI, SEGRETI E DATABASE
+# ==========================================
+.env
+database.db
+*.sqlite3
+
+# ==========================================
+# 3. DATI DINAMICI E IMMAGINI
+# ==========================================
+# Ignora le foto salvate dalla cassetta
+IOT_Brige/backend/immagini_ricevute/
+immagini_ricevute/
+
+# ==========================================
+# 4. MODELLI AI E MACHINE LEARNING
+# ==========================================
+# Modelli YOLO base (vengono scaricati in automatico)
+yolov8n.pt
+
+# Modelli addestrati per le anomalie
+*.joblib
+
+# NOTA: best.pt (il tuo modello YOLO custom) non è ignorato di default.
+# Se è troppo grande (> 100MB), GitHub lo rifiuterà. In tal caso decommenta la riga sotto:
+# best.pt
+
+# ==========================================
+# 5. C++ E PLATFORMIO (FIRMWARE ESP32)
+# ==========================================
+.pio/
+libdeps/
+*.o
+*.elf
+*.bin
+
+# ==========================================
+# 6. IDE E SISTEMA OPERATIVO
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# 7. SDK E BINARI ESTERNI
+# ==========================================
+# Hai un intero JDK nella repo! È enorme e va ignorato.
+IOT_Brige/backend/oracleJdk-25/
+oracleJdk-25/
