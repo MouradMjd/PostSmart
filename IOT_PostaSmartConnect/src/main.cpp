@@ -2,7 +2,6 @@
 // PROGETTO: PostaSmart Connect - Firmware v3.9 (Logic Fix)
 // FIX: Autorizzazione IMMEDIATA (senza ritardo LED) e rimozione Debounce
 // =================================================================
-
 #include <WiFi.h>
 #include <PubSubClient.h> 
 #include <FastLED.h> 
