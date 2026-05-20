@@ -25,4 +25,4 @@
 * **Machine Learning (`anomaly_detector.py`):** Sklearn-based Random Forest model with automatic retraining pipelines based on SQLite data[cite: 34].
 * **Database:** SQLite managed via SQLAlchemy to track `mailbox_info`, `event_logs`, and authorized tags[cite: 58, 540, 541].
 * [cite_start]**API Server (`api_server.py`):** Flask application exposing JSON endpoints for dynamic mapping and matplotlib-generated statistical charts[cite: 39, 461, 466].
-* **Deployment:** Hostedd on a Proxmox VE server utilizing lightweight LXC containers[cite: 631, 632].
+* **Deployment:** Hosteddoon a Proxmox VE server utilizing lightweight LXC containers[cite: 631, 632].
